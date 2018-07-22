@@ -4,7 +4,7 @@ Atom is an an XML-based Web content and metadata syndication format that describ
 
 The classes and enumerations that together compose the implementation of Atom are located in the _Argotic.Syndication_ namespace. The primary framework entities that you will use when working with Atom formated syndication resources are the _AtomFeed_ and _AtomEntry_ classes. These classes implement the _ISyndicationResource_ and _IExtensibleSyndicationObject_ interfaces, and provides an API that maps closely to the syndication specification entities as well as methods for consuming and persisting syndicated content. The framework will by default automatically load any syndication extensions that are present in addition to the syndicated content information and attempt to handle malformed XML data.
 
-!! Consuming syndicated content
+## Consuming syndicated content
 The _AtomFeed_ and _AtomEntry_ classes provides two ways of consuming syndicated content that conforms to the Atom syndication format. The first way to consume an Atom feed or Atom entry document is to use the static *Create* method exposed by the _AtomFeed_ and _AtomEntry_ classes, which provides a means of quickly consuming web content that is available at a given _Uri_:
 
 

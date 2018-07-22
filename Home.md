@@ -1,17 +1,18 @@
-# Argotic: We speak the language so you don't have to.
+**Argotic: We speak the language so you don't have to.**
 
 *ar·got·ic* (_ahr-got-ik_)
 A specialized idiomatic vocabulary peculiar to a particular class or group of people.
 
-__One of the most powerful and extensible web content syndication frameworks available to .NET developers.__
+Originally created by Brian Kuhn in 2007, Argotic is one of the most powerful and extensible web content syndication frameworks available to .NET developers.
 
-**Project Road Map**
+The project had become dormant, but has been brought back to life by [endjin](https://endjin.com), as Argotic is used to produce the [Azure Weekly Newsletter](http://azureweekly.info).
 
-- [[Argotic Syndication Framework 2008.1.0.0 Planning Center]]
-- [[Argotic Syndication Framework 2008.2.0.0 Planning Center]]
-- [[Argotic Syndication Framework 2008.3.0.0 Planning Center]]
-- [[Argotic Syndication Framework 2008.4.0.0 Planning Center]]
- 
+The project has been updated to .NET Standard 2.0. The source code is in the process of being cleaned up and updated to support the latest C# / .NET idioms.
+
+Argotic's home was originally on CodePlex, which has now been retired. This wiki was moved across and upgraded to support GitHub markdown.
+
+Argotic.Web has not been ported / updated.
+
 **Argotic In The Spotlight**
 
 - [dnrTV! Episode #70: The Argotic Syndication Framework](http://www.dnrtv.com/default.aspx?showNum=70)
@@ -94,6 +95,13 @@ _Really Simple Discovery (RSD)_
 - [[Configuring syndication resource providers within your application]]
 - [[Managing provider based syndicated content]]
 - Creating your own syndication provider
+
+** Historical Project Road Map**
+
+- [[Argotic Syndication Framework 2008.1.0.0 Planning Center]]
+- [[Argotic Syndication Framework 2008.2.0.0 Planning Center]]
+- [[Argotic Syndication Framework 2008.3.0.0 Planning Center]]
+- [[Argotic Syndication Framework 2008.4.0.0 Planning Center]]
 
 ## Project Contributors
 * [[Team Guides and Resources]]

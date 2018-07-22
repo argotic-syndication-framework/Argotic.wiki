@@ -21,10 +21,8 @@ __One of the most powerful and extensible web content syndication frameworks ava
 
 **Argotic In Action**
 
-- [Community Megaphone](http://www.communitymegaphone.com/)
+- [Azure Weekly](http://azureweekly.info)
 - [Dimecasts.net](http://www.dimecasts.net)
-- [Doppler](http://www.dopplerradio.net)
-- [FeedZero](http://www.feedzero.com)
 
 ## Getting Started With The Framework
 
@@ -83,7 +81,7 @@ _Attention Profiling Markup Language (APML)_
 
 _Web Log Markup Language (BlogML)_
 
-- [[Consuming portable web log content]]
+- [[Consuming web log markup language BlogML formatted content]]
 - [[Generating portable web log content]]
 
 _Really Simple Discovery (RSD)_

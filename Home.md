@@ -5,7 +5,6 @@ A specialized idiomatic vocabulary peculiar to a particular class or group of pe
 
 __One of the most powerful and extensible web content syndication frameworks available to .NET developers.__
 
-##Project Description##
 **Project Road Map**
 
 - [[Argotic Syndication Framework 2008.1.0.0 Planning Center]]

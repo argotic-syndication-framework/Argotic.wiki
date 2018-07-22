@@ -7,7 +7,7 @@ Originally created by Brian Kuhn in 2007, Argotic is one of the most powerful an
 
 The project had become dormant, but has been brought back to life by [endjin](https://endjin.com), as Argotic is used to produce the [Azure Weekly Newsletter](http://azureweekly.info).
 
-The project has been updated to .NET Standard 2.0. The source code is in the process of being cleaned up and updated to support the latest C# / .NET idioms.
+The project has been updated to .NET Standard 2.0. The source code is in the process of being cleaned up and updated to support the latest C# / .NET idioms. Updated NuGet packaged will be published shortly.
 
 Argotic's home was originally on CodePlex, which has now been retired. This wiki was moved across and upgraded to support GitHub markdown.
 

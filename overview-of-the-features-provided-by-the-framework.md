@@ -1,19 +1,20 @@
 # Overview of the features provided by the framework
 
 ## Broad coverage of popular content syndication formats
-* [[/Images/ApmlLogo.gif|]] Attention Profiling Markup Language (APML)
-* [[/Images/AtomLogo.gif|]] Atom Syndication Format
-* [[/Images/OpmlLogo.gif|]] Outline Processing Markup Language (OPML)
-* [[/Images/AutoDiscovery.gif|]] Really Simple Discovery (RSD)
-* [[/Images/RssLogo.gif|]] Really Simple Syndication (RSS)
-* [[/Images/XmlDocument.gif|]] Web Log Markup Language (BlogML)
 
-## [[/Images/PeerToPeer.gif|]] Simple programming interface for common network protocols
+* ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/apmllogo.gif) Attention Profiling Markup Language (APML)
+* ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/atomlogo.gif) Atom Syndication Format
+* ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/opmllogo.gif) Outline Processing Markup Language (OPML)
+* ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/autodiscovery.gif) Really Simple Discovery (RSD)
+* ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/rsslogo.gif) Really Simple Syndication (RSS)
+* ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/xmldocument.gif) Web Log Markup Language (BlogML)
+
+## ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/peertopeer.gif) Simple programming interface for common network protocols
 * Pingback Peer-To-Peer Notification
 * Trackback Peer-To-Peer Notification
 * Extensible Markup Language Remote Procedure Call (XML-RPC)
 
-## [[/Images/Extension.gif|]] Out-of-the-box support of common syndication extensions
+## ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/extension.gif) Out-of-the-box support of common syndication extensions
 * Apple iTunes
 * Basic Geocoding Vocabulary
 * BlogChannel
@@ -34,7 +35,7 @@
 * Well-Formed Web Comment API
 * Yahoo Media
 
-## [[/Images/Tools.gif|] Backward compatible consumption of legacy syndication formats
+## ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/tools.gif) Backward compatible consumption of legacy syndication formats
 * Atom Syndication Format 0.3
 * Outline Processing Markup Language (OPML) 1.0
 * Really Simple Discoverability (RSD) 0.6
@@ -43,7 +44,7 @@
 * Really Simple Syndication (RSS) 0.92
 * Really Simple Syndication (RSS) 0.91
 
-## [[/Images/ExternalReference.gif|]] External References
+## ![](https://raw.githubusercontent.com/wiki/endjin/Argotic/images/externalreference.gif) External References
 
 #### Content Syndicaton Formats
 - [Attention Profiling Markup Language (APML)  0.6](http://apml.pbwiki.com)

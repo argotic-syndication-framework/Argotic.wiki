@@ -111,4 +111,4 @@ The Argotic framework would not be where it is today without all of the feedback
 
 ## Do You Grok Argotic? Display our network badges!
 
-[images/grok-argotic.gif]] [images/net-argotic.gif]()
+![argotic](images/grok-argotic.gif) ![argotic .net](images/net-argotic.gif)

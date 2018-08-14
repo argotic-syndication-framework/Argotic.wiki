@@ -1,4 +1,4 @@
-**A .NET Standard port of the Argotic Syndication Framework for RSS / ATOM / RSD / OPML / APML / BlogML / Yahoo Media / iTunes**
+# A .NET Standard port of the Argotic Syndication Framework for RSS / ATOM / RSD / OPML / APML / BlogML / Yahoo Media / iTunes
 
 *ar·got·ic* (_ahr-got-ik_)
 A specialized idiomatic vocabulary peculiar to a particular class or group of people.
@@ -111,4 +111,4 @@ The Argotic framework would not be where it is today without all of the feedback
 
 ## Do You Grok Argotic? Display our network badges!
 
-[images/grok-argotic.gif] [images/net-argotic.gif]
+[images/grok-argotic.gif]] [images/net-argotic.gif]()

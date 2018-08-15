@@ -64,4 +64,4 @@ The other way to consume RSD formatted web log communication services is to use 
 	    document.Load(new XPathDocument(stream));
 	}
 
-Sample file that can be used with the above code example: [SampleRsdDocument.xml](samples/consuming-web-log-communication-services-information-SampleRsdDocument.xml")
+Sample file that can be used with the above code example: [SampleRsdDocument.xml](samples/consuming-web-log-communication-services-information-SampleRsdDocument.xml)

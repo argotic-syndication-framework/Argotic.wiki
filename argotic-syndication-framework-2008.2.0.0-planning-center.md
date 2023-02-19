@@ -7,13 +7,13 @@ Nothing here is finalized, let alone set in stone. Individuals working on the pr
 * [Issue Tracker](http://www.codeplex.com/Argotic/Project/ProjectRss.aspx?ProjectRSSFeed=codeplex%3a%2f%2fworkitem%2fArgotic)
 * [Source Code](http://www.codeplex.com/Argotic/Project/ProjectRss.aspx?ProjectRSSFeed=codeplex%3a%2f%2fsourcecontrol%2fArgotic)
 
-!!! Project Overview
+## Project Overview
 The focus of this release is to deliver a syndication resource data provider that utilizes SQL as its back-end data store and the associated SQL database schema, including scripted database installation support.
 
-!!! Project Schedule
+## Project Schedule
 [Development Calendar](http://www.google.com/calendar/embed?src=i4a79cb3ufukt4oiiqbq7apjm8%40group.calendar.google.com)
 
-!!! Project Status
+## Project Status
 Most current activity on the _Argotic Syndication Framework 2008.2.0.0_ front is wrapped up in planning, scoping, and assigning tasks. Please see the features and issues lists below for more information.
 
 *+Planned Features+*

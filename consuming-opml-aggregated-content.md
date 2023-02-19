@@ -10,11 +10,11 @@ The simplest way to consume an external OPML outline is to utilize the static *C
 
 ### How to consume an OPML document
 
+```csharp
+using Argotic.Syndication;
 
-	using Argotic.Syndication;
-	
-	OpmlDocument document = OpmlDocument.Create(new Uri("http://blog.oppositionallydefiant.com/opml.axd"));
-
+OpmlDocument document = OpmlDocument.Create(new Uri("http://blog.oppositionallydefiant.com/opml.axd"));
+```
 
 ## Example #2: Consuming an OPML outline from multiple data sources
 
@@ -22,36 +22,38 @@ OPML outlines may also consumed using the overloaded *Load* method, which is def
 
 ### How to load an OPML outline from multiple data sources
 
-	using System.IO;
-	using System.Xml;
-	using System.Xml.Xpath;
-	using Argotic.Syndication;
-	
-	OpmlDocument document = new OpmlDocument();
-	
-	using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
+```csharp
+using System.IO;
+using System.Xml;
+using System.Xml.Xpath;
+using Argotic.Syndication;
+
+OpmlDocument document = new OpmlDocument();
+
+using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
+{
+	document.Load(stream);
+}
+
+document = new OpmlDocument();
+using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
+{
+	XmlReaderSettings settings = new XmlReaderSettings();
+	settings.IgnoreComments = true;
+	settings.IgnoreWhitespace = true;
+
+	using (XmlReader reader = XmlReader.Create(stream, settings))
 	{
-	    document.Load(stream);
+		document.Load(reader);
 	}
-	
-	document    = new OpmlDocument();
-	using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
-	{
-	    XmlReaderSettings settings = new XmlReaderSettings();
-	    settings.IgnoreComments = true;
-	    settings.IgnoreWhitespace = true;
-	
-	    using (XmlReader reader = XmlReader.Create(stream, settings))
-	    {
-	        document.Load(reader);
-	    }
-	}
-	
-	document = new OpmlDocument();
-	using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
-	{
-	    document.Load(new XPathDocument(stream));
-	}
+}
+
+document = new OpmlDocument();
+using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
+{
+	document.Load(new XPathDocument(stream));
+}
+```
 
 Sample file that can be used with the above code example: [file:SimpleBlogroll.xml]
 
@@ -69,20 +71,23 @@ The _SyndicationResourceLoadSettings_ class exposes the following properties:
 
 ### How to limit the number of OPML outlines that are processed
 
-	using Argotic.Common;
-	using Argotic.Syndication;
-	
-	SyndicationResourceLoadSettings settings = new SyndicationResourceLoadSettings();
-	settings.RetrievalLimit = 5;
-	
-	Uri documentUrl = new Uri("http://blog.oppositionallydefiant.com/opml.axd");
-	OpmlDocument document = OpmlDocument.Create(documentUrl, settings);
-	
-	foreach (OpmlOutline outline in document.Outlines)
-	{
-	    // The outlines have been limited to the first 5 in the OPML document
-	}
+```csharp
+using Argotic.Common;
+using Argotic.Syndication;
+
+SyndicationResourceLoadSettings settings = new SyndicationResourceLoadSettings();
+settings.RetrievalLimit = 5;
+
+Uri documentUrl = new Uri("http://blog.oppositionallydefiant.com/opml.axd");
+OpmlDocument document = OpmlDocument.Create(documentUrl, settings);
+
+foreach (OpmlOutline outline in document.Outlines)
+{
+	// The outlines have been limited to the first 5 in the OPML document
+}
+```
 
 #### For more information about OPML
-- [http://www.opml.org]()
-- [http://en.wikipedia.org/wiki/OPML]()
+
+- http://www.opml.org
+- http://en.wikipedia.org/wiki/OPML

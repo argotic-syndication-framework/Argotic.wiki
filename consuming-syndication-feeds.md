@@ -10,22 +10,27 @@ The simplest way to consume an external syndication resource (e.g. feed) is to u
 
 ### How to consume an external RSS feed
 
-	using Argotic.Syndication;
-	
-	RssFeed feed = RssFeed.Create(new Uri("http://www.pwop.com/feed.aspx?show=dotnetrocks&filetype=master"));
+```csharp
+using Argotic.Syndication;
+
+RssFeed feed = RssFeed.Create(new Uri("http://www.pwop.com/feed.aspx?show=dotnetrocks&filetype=master"));
+```
 
 ### How to consume an external Atom feed
 
-	using Argotic.Syndication;
-	
-	AtomFeed feed = AtomFeed.Create(new Uri("http://planetatom.net/feed"));
+```csharp
+using Argotic.Syndication;
 
+AtomFeed feed = AtomFeed.Create(new Uri("http://planetatom.net/feed"));
+```
 
 ### How to consume an external stand-alone Atom entry document
 
-	using Argotic.Syndication;
-	
-	AtomEntry entry = AtomEntry.Create(new Uri("http://www.codeplex.com/download?ProjectName=Argotic&DownloadId=28562"));
+```csharp
+using Argotic.Syndication;
+
+AtomEntry entry = AtomEntry.Create(new Uri("http://www.codeplex.com/download?ProjectName=Argotic&DownloadId=28562"));
+```
 
 ## Example #2: Consuming syndicated content from multiple data sources
 
@@ -33,119 +38,124 @@ Syndication resources may also consumed using the overloaded **Load** method, wh
 
 ### How to load an RSS feed from multiple data sources
 
-	using System.IO;
-	using System.Xml;
-	using System.Xml.Xpath;
-	using Argotic.Syndication;
-	 
-	RssFeed feed = new RssFeed();
-	 
-	using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
-	{
-	    feed.Load(stream);
-	}
+```csharp
+using System.IO;
+using System.Xml;
+using System.Xml.Xpath;
+using Argotic.Syndication;
 	
-	feed = new RssFeed();
+RssFeed feed = new RssFeed();
+	
+using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
+{
+	feed.Load(stream);
+}
 
-	using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
-	{
-	    XmlReaderSettings settings = new XmlReaderSettings();
-	    settings.IgnoreComments = true;
-	    settings.IgnoreWhitespace = true;
-	
-	    using(XmlReader reader = XmlReader.Create(stream, settings))
-	    {
-	        feed.Load(reader);
-	    }
-	}
-	
-	feed = new RssFeed();
+feed = new RssFeed();
 
-	using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
+using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
+{
+	XmlReaderSettings settings = new XmlReaderSettings();
+	settings.IgnoreComments = true;
+	settings.IgnoreWhitespace = true;
+
+	using(XmlReader reader = XmlReader.Create(stream, settings))
 	{
-	    feed.Load(new XPathDocument(stream));
+		feed.Load(reader);
 	}
+}
+
+feed = new RssFeed();
+
+using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
+{
+	feed.Load(new XPathDocument(stream));
+}
+```
 
 Sample file that can be used with the above code example: [SimpleRssFeed.xml](samples/consuming-syndication-feeds-SimpleRssFeed.xml, "SimpleRssFeed.xml")
 
 ### How to load an Atom feed from multiple data sources
 
-	using System.IO;
-	using System.Xml;
-	using System.Xml.Xpath;
-	using Argotic.Syndication;
-	
-	AtomFeed feed = new AtomFeed();
-	
-	using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
-	{
-	    feed.Load(stream);
-	}
-	
-	feed = new AtomFeed();
+```csharp
+using System.IO;
+using System.Xml;
+using System.Xml.Xpath;
+using Argotic.Syndication;
 
-	using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
-	{
-	    XmlReaderSettings settings = new XmlReaderSettings();
-	    settings.IgnoreComments = true;
-	    settings.IgnoreWhitespace = true;
-	
-	    using (XmlReader reader = XmlReader.Create(stream, settings))
-	    {
-	        feed.Load(reader);
-	    }
-	}
-	
-	feed = new AtomFeed();
+AtomFeed feed = new AtomFeed();
 
-	using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
+using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
+{
+	feed.Load(stream);
+}
+
+feed = new AtomFeed();
+
+using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
+{
+	XmlReaderSettings settings = new XmlReaderSettings();
+	settings.IgnoreComments = true;
+	settings.IgnoreWhitespace = true;
+
+	using (XmlReader reader = XmlReader.Create(stream, settings))
 	{
-	    feed.Load(new XPathDocument(stream));
+		feed.Load(reader);
 	}
+}
+
+feed = new AtomFeed();
+
+using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
+{
+	feed.Load(new XPathDocument(stream));
+}
+```
 
 Sample file that can be used with the above code example: [SimpleAtomFeed.xml](samples/consuming-syndication-feeds-SimpleAtomFeed.xml, "SimpleAtomFeed.xml")
 
 ### How to load a stand-alone Atom entry document from multiple data sources
 
-	using System.IO;
-	using System.Xml;
-	using System.Xml.Xpath;
-	using Argotic.Syndication;
-	
-	AtomEntry entry = new AtomEntry();
-	
-	using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
-	{
-	    entry.Load(stream);
-	}
-	
-	entry = new AtomEntry();
+```csharp
+using System.IO;
+using System.Xml;
+using System.Xml.Xpath;
+using Argotic.Syndication;
 
-	using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
-	{
-	    XmlReaderSettings settings = new XmlReaderSettings();
-	    settings.IgnoreComments = true;
-	    settings.IgnoreWhitespace = true;
-	
-	    using (XmlReader reader = XmlReader.Create(stream, settings))
-	    {
-	        entry.Load(reader);
-	    }
-	}
-	
-	entry = new AtomEntry();
+AtomEntry entry = new AtomEntry();
 
-	using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
+using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
+{
+	entry.Load(stream);
+}
+
+entry = new AtomEntry();
+
+using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
+{
+	XmlReaderSettings settings = new XmlReaderSettings();
+	settings.IgnoreComments = true;
+	settings.IgnoreWhitespace = true;
+
+	using (XmlReader reader = XmlReader.Create(stream, settings))
 	{
-	    entry.Load(new XPathDocument(stream));
+		entry.Load(reader);
 	}
+}
+
+entry = new AtomEntry();
+
+using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
+{
+	entry.Load(new XPathDocument(stream));
+}
+```
 
 Sample file that can be used with the above code example: [AtomEntryDocument.xml](samples/consuming-syndication-feeds-AtomEntryDocument.xml, "AtomEntryDocument.xml")
 
 ## Example #3: Specifying the set of features to support when loading syndicated content
 
-The framework provides a means of specifying the set of features that are supported when loading a syndication resource via the _SyndicationResourceLoadSettings_ class. This class is passed as an argument to the **Create** and **Load** methods of the syndication resource in order to configure how the load oper
-ation is performed.
+The framework provides a means of specifying the set of features that are supported when loading a syndication resource via the _SyndicationResourceLoadSettings_ class. This class is passed as an argument to the **Create** and **Load** methods of the syndication resource in order to configure how the load operation is performed.
 
 The _SyndicationResourceLoadSettings_ class exposes the following properties:
 
@@ -157,32 +167,36 @@ The _SyndicationResourceLoadSettings_ class exposes the following properties:
 
 ### How to limit the number of RSS channel items that are processed
 
-	using Argotic.Common;
-	using Argotic.Syndication;
-	
-	SyndicationResourceLoadSettings settings = new SyndicationResourceLoadSettings();
-	settings.RetrievalLimit = 10;
-	
-	Uri feedUrl = new Uri("http://www.pwop.com/feed.aspx?show=dotnetrocks&filetype=master");
-	RssFeed feed = RssFeed.Create(feedUrl, settings);
-	
-	foreach (RssItem item in feed.Channel.Items)
-	{
-	    // The items have been limited to the first 10 in the feed channel
-	}
+```csharp
+using Argotic.Common;
+using Argotic.Syndication;
+
+SyndicationResourceLoadSettings settings = new SyndicationResourceLoadSettings();
+settings.RetrievalLimit = 10;
+
+Uri feedUrl = new Uri("http://www.pwop.com/feed.aspx?show=dotnetrocks&filetype=master");
+RssFeed feed = RssFeed.Create(feedUrl, settings);
+
+foreach (RssItem item in feed.Channel.Items)
+{
+	// The items have been limited to the first 10 in the feed channel
+}
+```
 
 ### How to limit the number of Atom feed entries that are processed
 
-	using Argotic.Common;
-	using Argotic.Syndication;
-	
-	SyndicationResourceLoadSettings settings = new SyndicationResourceLoadSettings();
-	settings.RetrievalLimit = 10;
-	
-	Uri feedUrl = new Uri("http://planetatom.net/feed");
-	AtomFeed feed = AtomFeed.Create(feedUrl, settings);
-	
-	foreach (AtomEntry entry in feed.Entries)
-	{
-	    // The entries have been limited to the first 10 in the feed
-	}
+```csharp
+using Argotic.Common;
+using Argotic.Syndication;
+
+SyndicationResourceLoadSettings settings = new SyndicationResourceLoadSettings();
+settings.RetrievalLimit = 10;
+
+Uri feedUrl = new Uri("http://planetatom.net/feed");
+AtomFeed feed = AtomFeed.Create(feedUrl, settings);
+
+foreach (AtomEntry entry in feed.Entries)
+{
+	// The entries have been limited to the first 10 in the feed
+}
+```

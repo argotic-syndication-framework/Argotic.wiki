@@ -31,41 +31,43 @@ The _GenericSyndicationCategory_ class exposes the following properties:
 
 ## Consuming syndicated content without prior knowledge of the format it conforms to
 
-	using Argotic.Common;
-	using Argotic.Syndication;
+```csharp
+using Argotic.Common;
+using Argotic.Syndication;
+
+GenericSyndicationFeed feed = GenericSyndicationFeed.Create(new Uri("http://www.pwop.com/feed.aspx?show=dotnetrocks&filetype=master"));
+
+SyndicationContentFormat format = feed.Format;
+string name = feed.Title;
+string description = feed.Description;
+CultureInfo language = feed.Language;
+DateTime lastUpdatedOn = feed.LastUpdatedOn;
+
+foreach(GenericSyndicationCategory category in feed.Categories)
+{
+	string term = category.Term;
+	string scheme = category.Scheme;
+}
+
+foreach (GenericSyndicationItem item in feed.Items)
+{
+	string title = item.Title;
+	string summary = item.Summary;
+	DateTime publishedOn = item.PublishedOn;
 	
-	GenericSyndicationFeed feed = GenericSyndicationFeed.Create(new Uri("http://www.pwop.com/feed.aspx?show=dotnetrocks&filetype=master"));
-	
-	SyndicationContentFormat format = feed.Format;
-	string name = feed.Title;
-	string description = feed.Description;
-	CultureInfo language = feed.Language;
-	DateTime lastUpdatedOn = feed.LastUpdatedOn;
-	
-	foreach(GenericSyndicationCategory category in feed.Categories)
+	foreach (GenericSyndicationCategory category in feed.Categories)
 	{
-	    string term = category.Term;
-	    string scheme = category.Scheme;
+		string itemCategoryTerm = category.Term;
+		string itemCategoryTScheme = category.Scheme;
 	}
-	
-	foreach (GenericSyndicationItem item in feed.Items)
+}
+
+if (feed.Format == SyndicationContentFormat.Rss)
+{
+	RssFeed rssFeed = feed.Resource as RssFeed;
+	if (rssFeed != null)
 	{
-	    string title = item.Title;
-	    string summary = item.Summary;
-	    DateTime publishedOn = item.PublishedOn;
-	    
-	    foreach (GenericSyndicationCategory category in feed.Categories)
-	    {
-	        string itemCategoryTerm = category.Term;
-	        string itemCategoryTScheme = category.Scheme;
-	    }
+		// Process format specific information
 	}
-	
-	if (feed.Format == SyndicationContentFormat.Rss)
-	{
-	    RssFeed rssFeed = feed.Resource as RssFeed;
-	    if (rssFeed != null)
-	    {
-	        // Process format specific information
-	    }
-	}
+}
+```

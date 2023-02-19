@@ -2,7 +2,7 @@
 
 The framework is segmented logically using namespaces that organize code and provides a way to create globally unique types. While the breadth and depth of functionality that the framework provides can often seem daunting at first, most common usage scenarios will be handled by the framework classes listed below. These classes also provide a good starting point for familiarizing yourself with the framework’s capabilities.
 
-## Common/Shared Entities ##
+## Common/Shared Entities
 
 - **ISyndicationResource**
 	- __Purpose:__  Allows an object to implement a syndication resource by representing a set of properties, methods, indexers and events common to web content syndication resources. Can be used to reliably add custom syndication formats not implemented in the framework.
@@ -17,7 +17,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Common_
 	- __Namespace:__  _Argotic.Common_
 
-##Really Simple Syndication (RSS)##
+## Really Simple Syndication (RSS)
 
 - **RssFeed**
 	- __Purpose:__ Represents a Really Simple Syndication (RSS) syndication feed.
@@ -40,7 +40,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication_
 
-##Atom Syndication Format##
+## Atom Syndication Format
 
 - **AtomFeed**
 	- __Purpose:__ Represents an Atom syndication feed, including metadata about the feed, and some or all of the entries associated with it.
@@ -59,7 +59,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication_
 
-##Format Agnostic Feed Retrieval##
+## Format Agnostic Feed Retrieval
 
 - **GenericSyndicationFeed**
 	- __Purpose:__ Represents a format agnostic view of a syndication feed.
@@ -74,7 +74,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication_
 
-##Outline Processor Markup Language (OPML)##
+## Outline Processor Markup Language (OPML)
 
 - **OpmlDocument**
 	- __Purpose:__ Represents a Outline Processor Markup Language (OPML) syndication resource.
@@ -85,7 +85,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication_
 
-##Attention Profiling Markup Language (APML)##
+## Attention Profiling Markup Language (APML)
 
 - **ApmlDocument**
 	- __Purpose:__ Represents a Attention Profiling Markup Language (APML) syndication resource.
@@ -100,7 +100,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication.Specialized_
 
-##Web Log Markup Language (BlogML)##
+## Web Log Markup Language (BlogML)
 
 - **BlogMLDocument**
 	- __Purpose:__ Represents a Web Log Markup Language (BlogML) syndication resource.
@@ -119,7 +119,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication.Specialized_
 
-##Really Simple Discovery (RSD)##
+## Really Simple Discovery (RSD)
 
 - **RsdDocument**
 	- __Purpose:__ Represents a Really Simple Discovery (RSD) syndication resource.
@@ -131,7 +131,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Syndication.Specialized_
 
-##Trackback Peer-to-Peer Notification##
+## Trackback Peer-to-Peer Notification
 
 - **TrackbackClient**
 	- __Purpose:__ Allows applications to send and received notification pings by using the Trackback peer-to-peer notification protocol.
@@ -146,7 +146,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Net_
 
-##Extensible Markup Language Remote Procedure Call (XML-RPC)##
+## Extensible Markup Language Remote Procedure Call (XML-RPC)
 
 - **XmlRpcClient**
 	- __Purpose:__ Allows applications to send remote procedure calls by using the Extensible Markup Language Remote Procedure Call (XML-RPC) protocol.
@@ -161,7 +161,7 @@ The framework is segmented logically using namespaces that organize code and pro
 	- __Assembly:__  _Argotic.Core_
 	- __Namespace:__  _Argotic.Net_
 
-##Extensible Provider Model##
+## Extensible Provider Model
 
 - **SyndicationResourceProvider**
 	- __Purpose:__ Provides a base implementation for the syndication resource extensible provider model.

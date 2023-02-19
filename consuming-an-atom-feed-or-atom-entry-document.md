@@ -33,26 +33,26 @@ AtomFeed feed = new AtomFeed();
 
 using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
 {
-	feed.Load(stream);
+    feed.Load(stream);
 }
 
 feed = new AtomFeed();
 using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
 {
-	XmlReaderSettings settings = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
+    XmlReaderSettings settings = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
 
-	using (XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		feed.Load(reader);
-	}
+    using (XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        feed.Load(reader);
+    }
 }
 
 feed = new AtomFeed();
 using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Open, FileAccess.Read))
 {
-	feed.Load(new XPathDocument(stream));
+    feed.Load(new XPathDocument(stream));
 }
 ```
 
@@ -68,26 +68,26 @@ AtomEntry entry = new AtomEntry();
 
 using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
 {
-	entry.Load(stream);
+    entry.Load(stream);
 }
 
 entry = new AtomEntry();
 using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
 {
-	XmlReaderSettings settings = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
+    XmlReaderSettings settings = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
 
-	using (XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		entry.Load(reader);
-	}
+    using (XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        entry.Load(reader);
+    }
 }
 
 entry = new AtomEntry();
 using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Open, FileAccess.Read))
 {
-	entry.Load(new XPathDocument(stream));
+    entry.Load(new XPathDocument(stream));
 }
 ```
 
@@ -119,7 +119,7 @@ AtomFeed feed = AtomFeed.Create(feedUrl, settings);
 
 foreach (AtomEntry entry in feed.Entries)
 {
-	// The entries have been limited to the first 10 in the feed
+    // The entries have been limited to the first 10 in the feed
 }
 ```
 

@@ -10,11 +10,11 @@ The classes that together compose the implementation of APML are located in the 
 
 The APML document representing a particular web resource can be found in the header of the page. It is represented by a HTML element that looks like this:
 
-	<link rel="meta" type="application/xml+apml" title="{Human readable label for attention data}" href="{Absolute URI that points to the APML formatted attention data}"/>
+    <link rel="meta" type="application/xml+apml" title="{Human readable label for attention data}" href="{Absolute URI that points to the APML formatted attention data}"/>
 
 Example:
-	
-	<link rel="meta" type="application/xml+apml" title="APML 0.6" href="http://apml.pbwiki.com/apml"/>
+    
+    <link rel="meta" type="application/xml+apml" title="APML 0.6" href="http://apml.pbwiki.com/apml"/>
 
 
 ## Consuming syndicated attention data
@@ -28,11 +28,11 @@ ApmlDocument document = ApmlDocument.Create(new Uri("http://aura.darkstar.sunlab
 
 foreach (ApmlProfile profile in document.Profiles)
 {
-	if (profile.Name == document.DefaultProfileName)
-	{
-		//  Perform some processing on the attention profile
-		break;
-	}
+    if (profile.Name == document.DefaultProfileName)
+    {
+        //  Perform some processing on the attention profile
+        break;
+    }
 }
 ```
 
@@ -48,28 +48,28 @@ ApmlDocument document = new ApmlDocument();
 
 using (FileStream stream = new FileStream("SampleAttentionProfile.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(stream);
+    document.Load(stream);
 }
 
 document = new ApmlDocument();
 
 using (FileStream stream = new FileStream("SampleAttentionProfile.xml", FileMode.Open, FileAccess.Read))
 {
-	XmlReaderSettings settings = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
+    XmlReaderSettings settings = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
 
-	using (XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		document.Load(reader);
-	}
+    using (XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        document.Load(reader);
+    }
 }
 
 document = new ApmlDocument();
 
 using (FileStream stream = new FileStream("SampleAttentionProfile.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(new XPathDocument(stream));
+    document.Load(new XPathDocument(stream));
 }
 ```
 

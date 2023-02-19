@@ -29,7 +29,7 @@ feed.Channel.AddItem(item);
 
 using(FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Create, FileAccess.Write))
 {
-	feed.Save(stream);
+    feed.Save(stream);
 }
 ```
 
@@ -58,20 +58,20 @@ RssFeed feed = new RssFeed();
 feed.Channel.Link = new Uri("http://localhost");
 feed.Channel.Title = "Compact RSS Feed";
 feed.Channel.Description = "A minimal and non-indented RSS 2.0 syndication feed.";
-	
+    
 RssItem item = new RssItem();
 item.Title = "Simple RSS Item";
 item.Link = new Uri("http://localhost/items/SimpleRSSItem.aspx");
 item.Description = "A minimal RSS channel item.";
-	
+    
 feed.Channel.AddItem(item);
 
 using (FileStream stream = new FileStream("CompactRssFeed.xml", FileMode.Create, FileAccess.Write))
 {
-	SyndicationResourceSaveSettings settings = new SyndicationResourceSaveSettings();
-	settings.MinimizeOutputSize = true;
+    SyndicationResourceSaveSettings settings = new SyndicationResourceSaveSettings();
+    settings.MinimizeOutputSize = true;
 
-	feed.Save(stream, settings);
+    feed.Save(stream, settings);
 }
 ```
 

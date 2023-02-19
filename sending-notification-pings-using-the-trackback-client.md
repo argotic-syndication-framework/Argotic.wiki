@@ -34,10 +34,10 @@ TrackbackResponse response  = client.Send(message);
 // Verify response to the trackback ping
 if (response != null)
 {
-	if (response.HasError)
-	{
-		// Use the TrackbackResponse.ErrorMessage property to determine the reason the trackback ping failed
-	}
+    if (response.HasError)
+    {
+        // Use the TrackbackResponse.ErrorMessage property to determine the reason the trackback ping failed
+    }
 }
 ```
 

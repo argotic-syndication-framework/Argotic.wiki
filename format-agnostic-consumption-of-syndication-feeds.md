@@ -45,29 +45,29 @@ DateTime lastUpdatedOn = feed.LastUpdatedOn;
 
 foreach(GenericSyndicationCategory category in feed.Categories)
 {
-	string term = category.Term;
-	string scheme = category.Scheme;
+    string term = category.Term;
+    string scheme = category.Scheme;
 }
 
 foreach (GenericSyndicationItem item in feed.Items)
 {
-	string title = item.Title;
-	string summary = item.Summary;
-	DateTime publishedOn = item.PublishedOn;
-	
-	foreach (GenericSyndicationCategory category in feed.Categories)
-	{
-		string itemCategoryTerm = category.Term;
-		string itemCategoryTScheme = category.Scheme;
-	}
+    string title = item.Title;
+    string summary = item.Summary;
+    DateTime publishedOn = item.PublishedOn;
+    
+    foreach (GenericSyndicationCategory category in feed.Categories)
+    {
+        string itemCategoryTerm = category.Term;
+        string itemCategoryTScheme = category.Scheme;
+    }
 }
 
 if (feed.Format == SyndicationContentFormat.Rss)
 {
-	RssFeed rssFeed = feed.Resource as RssFeed;
-	if (rssFeed != null)
-	{
-		// Process format specific information
-	}
+    RssFeed rssFeed = feed.Resource as RssFeed;
+    if (rssFeed != null)
+    {
+        // Process format specific information
+    }
 }
 ```

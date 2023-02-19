@@ -21,31 +21,31 @@ using System.IO;
 using System.Xml;
 using System.Xml.Xpath;
 using Argotic.Syndication;
-	
+    
 RssFeed feed    = new RssFeed();
-	
+    
 using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
 {
-	feed.Load(stream);
-}
-
-feed    = new RssFeed();
-using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
-{
-	XmlReaderSettings settings  = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
-
-	using(XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		feed.Load(reader);
-	}
+    feed.Load(stream);
 }
 
 feed = new RssFeed();
 using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
 {
-	feed.Load(new XPathDocument(stream));
+    XmlReaderSettings settings  = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
+
+    using(XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        feed.Load(reader);
+    }
+}
+
+feed = new RssFeed();
+using (FileStream stream = new FileStream("SimpleRssFeed.xml", FileMode.Open, FileAccess.Read))
+{
+    feed.Load(new XPathDocument(stream));
 }
 ```
 
@@ -77,7 +77,7 @@ RssFeed feed = RssFeed.Create(feedUrl, settings);
 
 foreach (RssItem item in feed.Channel.Items)
 {
-	// The items have been limited to the first 10 in the feed channel
+    // The items have been limited to the first 10 in the feed channel
 }
 ```
 

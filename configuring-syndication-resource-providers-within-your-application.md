@@ -4,11 +4,11 @@ The first step is add the framework configuration sections for the features you 
 
 ```xml
 <configSections>
-	<!-- Syndication resources configuration section -->
-	<section name="argotic.syndication" type="Argotic.Configuration.Provider.SyndicationResourceSection, Argotic.Core"/>
+    <!-- Syndication resources configuration section -->
+    <section name="argotic.syndication" type="Argotic.Configuration.Provider.SyndicationResourceSection, Argotic.Core"/>
 
-	<!-- Syndication HTTP Handler configuration section -->
-	<section name="argotic.web.httpHandler" type="Argotic.Configuration.SyndicationResourceHandlerSection, Argotic.Web"/>
+    <!-- Syndication HTTP Handler configuration section -->
+    <section name="argotic.web.httpHandler" type="Argotic.Configuration.SyndicationResourceHandlerSection, Argotic.Web"/>
 </configSections>
 ```
 
@@ -20,9 +20,9 @@ The next step is to define the referenced configuration sections:
 ```xml
 <!-- Configure provider(s) used to store syndicated content and indicate the default provider to use -->
 <argotic.syndication defaultProvider="MySyndicationResourceProvider">
-	<providers>
-	<add name="MySyndicationResourceProvider" type="Argotic.Configuration.Provider.XmlSyndicationResourceProvider, Argotic.Core" applicationName="/" path="~/App_Data/Syndication" />
-	</providers>
+    <providers>
+    <add name="MySyndicationResourceProvider" type="Argotic.Configuration.Provider.XmlSyndicationResourceProvider, Argotic.Core" applicationName="/" path="~/App_Data/Syndication" />
+    </providers>
 </argotic.syndication>
 ```
 
@@ -31,10 +31,10 @@ In the configuration section above, a single syndication resource provider is co
 ```xml
 <!-- Configure syndication HTTP handler (typically used by ASP.NET applications to act as a generic endpoint for managed syndicated content) -->
 <argotic.web.httpHandler
-	enableCaching="true"
-	format="Rss"
-	updatableWithin="0:15:0.0"
-	validFor="0:59:0.0" 
+    enableCaching="true"
+    format="Rss"
+    updatableWithin="0:15:0.0"
+    validFor="0:59:0.0" 
 />
 ```
 
@@ -46,7 +46,7 @@ Classic:
 
 ```xml
 <httpHandlers>
-	<add verb="GET,HEAD" path="syndication.axd" type="Argotic.Web.SyndicationResourceHandler, Argotic.Web" validate="false" />
+    <add verb="GET,HEAD" path="syndication.axd" type="Argotic.Web.SyndicationResourceHandler, Argotic.Web" validate="false" />
 </httpHandlers>
 ```
 
@@ -54,7 +54,7 @@ Integrated:
 
 ```xml
 <handlers>
-	<add name="SyndicationHandler" verb="GET,HEAD" path="syndication.axd" type="Argotic.Web.SyndicationResourceHandler, Argotic.Web" />
+    <add name="SyndicationHandler" verb="GET,HEAD" path="syndication.axd" type="Argotic.Web.SyndicationResourceHandler, Argotic.Web" />
 </handlers>
 ```
 

@@ -51,7 +51,7 @@ feed.Channel.AddItem(item);
 //  Persist extended feed
 using (FileStream stream = new FileStream("ExtendedFeed.rss.xml", FileMode.Create, FileAccess.Write))
 {
-	feed.Save(stream);
+    feed.Save(stream);
 }
 ```
 

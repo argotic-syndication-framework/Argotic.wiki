@@ -42,7 +42,7 @@ feed.AddEntry(entry);
 
 using (FileStream stream = new FileStream("SimpleAtomFeed.xml", FileMode.Create, FileAccess.Write))
 {
-	feed.Save(stream);
+    feed.Save(stream);
 }
 ```
 
@@ -69,7 +69,7 @@ entry.Links.Add(alternateLink);
 
 using (FileStream stream = new FileStream("AtomEntryDocument.xml", FileMode.Create, FileAccess.Write))
 {
-	entry.Save(stream);
+    entry.Save(stream);
 }
 ```
 
@@ -121,10 +121,10 @@ feed.AddEntry(entry);
 
 using (FileStream stream = new FileStream("CompactAtomFeed.xml", FileMode.Create, FileAccess.Write))
 {
-	SyndicationResourceSaveSettings settings = new SyndicationResourceSaveSettings();
-	settings.MinimizeOutputSize = true;
+    SyndicationResourceSaveSettings settings = new SyndicationResourceSaveSettings();
+    settings.MinimizeOutputSize = true;
 
-	feed.Save(stream);
+    feed.Save(stream);
 }
 ```
 

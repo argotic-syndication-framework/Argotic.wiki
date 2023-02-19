@@ -29,7 +29,7 @@ document.AddOutline(OpmlOutline.CreateSubscriptionListOutline("The ZBuffer", "rs
 
 using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Create, FileAccess.Write))
 {
-	document.Save(stream);
+    document.Save(stream);
 }
 ```
 
@@ -68,9 +68,9 @@ document.AddOutline(OpmlOutline.CreateSubscriptionListOutline("The ZBuffer", "rs
 
 using (FileStream stream = new FileStream("CompactBlogroll.xml", FileMode.Create, FileAccess.Write))
 {
-	SyndicationResourceSaveSettings settings = new SyndicationResourceSaveSettings();
-	settings.MinimizeOutputSize = true;
+    SyndicationResourceSaveSettings settings = new SyndicationResourceSaveSettings();
+    settings.MinimizeOutputSize = true;
 
-	document.Save(stream, settings);
+    document.Save(stream, settings);
 }
 ```

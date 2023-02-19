@@ -32,26 +32,26 @@ OpmlDocument document = new OpmlDocument();
 
 using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(stream);
+    document.Load(stream);
 }
 
 document = new OpmlDocument();
 using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
 {
-	XmlReaderSettings settings = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
+    XmlReaderSettings settings = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
 
-	using (XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		document.Load(reader);
-	}
+    using (XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        document.Load(reader);
+    }
 }
 
 document = new OpmlDocument();
 using (FileStream stream = new FileStream("SimpleBlogroll.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(new XPathDocument(stream));
+    document.Load(new XPathDocument(stream));
 }
 ```
 
@@ -83,7 +83,7 @@ OpmlDocument document = OpmlDocument.Create(documentUrl, settings);
 
 foreach (OpmlOutline outline in document.Outlines)
 {
-	// The outlines have been limited to the first 5 in the OPML document
+    // The outlines have been limited to the first 5 in the OPML document
 }
 ```
 

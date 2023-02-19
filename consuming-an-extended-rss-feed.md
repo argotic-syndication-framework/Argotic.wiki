@@ -16,27 +16,27 @@ RssFeed feed = RssFeed.Create(new Uri("http://www.pwop.com/feed.aspx?show=dotnet
 //  Verify feed channel is extended
 if (feed.Channel.HasExtensions)
 {
-	//  Retrieve iTunes syndication extension for channel using predicate-based search
-	ITunesSyndicationExtension itunesChannelExtension   = feed.Channel.FindExtension(ITunesSyndicationExtension.MatchByType) as ITunesSyndicationExtension;
+    //  Retrieve iTunes syndication extension for channel using predicate-based search
+    ITunesSyndicationExtension itunesChannelExtension   = feed.Channel.FindExtension(ITunesSyndicationExtension.MatchByType) as ITunesSyndicationExtension;
 
-	if (itunesChannelExtension != null)
-	{
-		// Process channel iTunes extension information
-	}
+    if (itunesChannelExtension != null)
+    {
+        // Process channel iTunes extension information
+    }
 }
 
 foreach (RssItem item in feed.Channel.Items)
 {
-	//  Verify channel item is extended
-	if (item.HasExtensions)
-	{
-		//  Retrieve iTunes syndication extension for channel item using predicate-based search
-		ITunesSyndicationExtension itunesItemExtension = item.FindExtension(ITunesSyndicationExtension.MatchByType) as ITunesSyndicationExtension;
-		if (itunesItemExtension != null)
-		{
-			// Process iTunes extension information for current channel item
-		}
-	}
+    //  Verify channel item is extended
+    if (item.HasExtensions)
+    {
+        //  Retrieve iTunes syndication extension for channel item using predicate-based search
+        ITunesSyndicationExtension itunesItemExtension = item.FindExtension(ITunesSyndicationExtension.MatchByType) as ITunesSyndicationExtension;
+        if (itunesItemExtension != null)
+        {
+            // Process iTunes extension information for current channel item
+        }
+    }
 }
 ```
 

@@ -26,14 +26,14 @@ The _RsdDocument_ class provides two ways of consuming syndicated content that c
 using Argotic.Syndication.Specialized;
 
 RsdDocument document = RsdDocument.Create(new Uri("http://blog.oppositionallydefiant.com/rsd.axd"));
-			
+            
 foreach(RsdApplicationInterface api in document.Interfaces)
 {
-	if (api.IsPreferred)
-	{
-		// Perform some processing on the application programming interface
-		break;
-	}
+    if (api.IsPreferred)
+    {
+        // Perform some processing on the application programming interface
+        break;
+    }
 }
 ```
 
@@ -49,28 +49,28 @@ RsdDocument document = new RsdDocument();
 
 using (FileStream stream = new FileStream("SampleRsdDocument.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(stream);
+    document.Load(stream);
 }
 
 document = new RsdDocument();
 
 using (FileStream stream = new FileStream("SampleRsdDocument.xml", FileMode.Open, FileAccess.Read))
 {
-	XmlReaderSettings settings = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
+    XmlReaderSettings settings = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
 
-	using (XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		document.Load(reader);
-	}
+    using (XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        document.Load(reader);
+    }
 }
 
 document = new RsdDocument();
 
 using (FileStream stream = new FileStream("SampleRsdDocument.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(new XPathDocument(stream));
+    document.Load(new XPathDocument(stream));
 }
 ```
 

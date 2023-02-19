@@ -15,10 +15,10 @@ BlogMLDocument document = BlogMLDocument.Create(new Uri("http://www.example.org/
 
 foreach (BlogMLPost post in document.Posts)
 {
-	if (post.ApprovalStatus == BlogMLApprovalStatus.Approved)
-	{
-		//  Perform some processing on the blog post
-	}
+    if (post.ApprovalStatus == BlogMLApprovalStatus.Approved)
+    {
+        //  Perform some processing on the blog post
+    }
 }
 ```
 
@@ -34,26 +34,26 @@ BlogMLDocument document = new BlogMLDocument();
 
 using (FileStream stream = new FileStream("SampleWeblogContent.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(stream);
+    document.Load(stream);
 }
 
 document = new BlogMLDocument();
 using (FileStream stream = new FileStream("SampleWeblogContent.xml", FileMode.Open, FileAccess.Read))
 {
-	XmlReaderSettings settings  = new XmlReaderSettings();
-	settings.IgnoreComments = true;
-	settings.IgnoreWhitespace = true;
+    XmlReaderSettings settings  = new XmlReaderSettings();
+    settings.IgnoreComments = true;
+    settings.IgnoreWhitespace = true;
 
-	using (XmlReader reader = XmlReader.Create(stream, settings))
-	{
-		document.Load(reader);
-	}
+    using (XmlReader reader = XmlReader.Create(stream, settings))
+    {
+        document.Load(reader);
+    }
 }
 
 document = new BlogMLDocument();
 using (FileStream stream = new FileStream("SampleWeblogContent.xml", FileMode.Open, FileAccess.Read))
 {
-	document.Load(new XPathDocument(stream));
+    document.Load(new XPathDocument(stream));
 }
 ```
 
